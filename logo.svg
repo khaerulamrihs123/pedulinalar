@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Logo Peduli Nalar">
+  <defs>
+    <style>
+      .brain{fill:none;stroke:#0a6bff;stroke-width:12;stroke-linecap:round;stroke-linejoin:round}
+      .bulb{fill:none;stroke:#ff9a1c;stroke-width:10;stroke-linecap:round;stroke-linejoin:round}
+      .fil-bulb{fill:#ff9a1c}
+    </style>
+  </defs>
+
+  <!-- simplified brain outline -->
+  <path class="brain" d="M103 226c-8-28 4-74 36-96 24-17 64-28 99-18 32 9 55 32 80 49 28 19 60 34 79 62 16 24 20 58 12 86-11 39-42 68-76 86-30 16-67 20-100 11-36-9-68-32-99-51-25-15-52-30-70-55-17-24-18-64-11-84z"/>
+
+  <!-- left inner curves -->
+  <path class="brain" d="M130 180c-12 10-20 26-18 42 3 24 26 42 46 52"/>
+  <path class="brain" d="M180 150c14-6 32-8 48-4 22 6 36 22 52 34"/>
+
+  <!-- right inner curves -->
+  <path class="brain" d="M340 160c18 8 32 22 36 40 6 30-6 56-24 74"/>
+  <path class="brain" d="M300 210c10 22 8 48-6 66"/>
+
+  <!-- lightbulb in center -->
+  <g transform="translate(226,210)">
+    <circle class="bulb" cx="0" cy="-10" r="34" />
+    <path class="bulb" d="M-18 26h36v8a6 6 0 0 1-6 6h-24a6 6 0 0 1-6-6v-8z"/>
+    <rect x="-10" y="18" width="20" height="8" rx="2" class="fil-bulb"/>
+    <path d="M-10 0c6 6 14 6 20 0" stroke="#ff9a1c" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <g stroke="#ff9a1c" stroke-width="4" stroke-linecap="round">
+      <line x1="0" y1="-46" x2="0" y2="-62"/>
+      <line x1="-24" y1="-34" x2="-38" y2="-42"/>
+      <line x1="24" y1="-34" x2="38" y2="-42"/>
+    </g>
+  </g>
+
+  <!-- caption text (optional) -->
+  <text x="256" y="474" font-family="Inter, sans-serif" font-weight="700" font-size="28" text-anchor="middle" fill="#0a6bff">Peduli Nalar</text>
+  <text x="256" y="498" font-family="IBM Plex Mono, monospace" font-size="12" text-anchor="middle" fill="#0a6bff">Cahaya Akal Sehat</text>
+</svg>

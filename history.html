@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PeduliNalar — Riwayat Pemeriksaan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="watermark"></div>
+
+<header class="topbar">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <img src="logo.svg" alt="Logo PeduliNalar" class="brand-logo">
+      <span class="brand-name">PeduliNalar</span>
+    </a>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="app.html">Pemeriksaan</a>
+      <a href="history.html" class="active">Riwayat</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap history-page">
+  <div class="report-head">
+    <h1>Riwayat Pemeriksaan</h1>
+    <span class="case-id">TERSIMPAN DI PERANGKAT INI</span>
+  </div>
+  <p class="report-sub">Daftar berkas yang pernah Anda periksa. Riwayat ini tersimpan secara lokal di browser Anda — tidak dikirim atau disimpan di server mana pun.</p>
+
+  <div class="history-toolbar">
+    <input type="text" id="historySearch" placeholder="Cari berdasarkan kata kunci...">
+    <select id="historyFilter">
+      <option value="all">Semua Verdict</option>
+      <option value="AMAN">Aman</option>
+      <option value="PERLU_KONFIRMASI">Perlu Konfirmasi</option>
+      <option value="BERPOTENSI_HOAKS">Berpotensi Hoaks</option>
+    </select>
+    <button class="btn btn-ghost" id="historyClearBtn">🗑️ Hapus Semua Riwayat</button>
+  </div>
+
+  <div id="historyEmpty" class="history-empty" style="display:none;">
+    <p>Belum ada riwayat pemeriksaan. Mulai periksa konten di halaman <a href="app.html">Mulai Scan</a>.</p>
+  </div>
+
+  <div id="historyList" class="history-list"></div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

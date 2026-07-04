@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PeduliNalar — Berkas Pemeriksaan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="watermark"></div>
+
+<header class="topbar">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <img src="logo.svg" alt="Logo PeduliNalar" class="brand-logo">
+      <span class="brand-name">PeduliNalar</span>
+    </a>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="app.html" class="active">Pemeriksaan</a>
+      <a href="history.html">Riwayat</a>
+    </nav>
+  </div>
+</header>
+
+<div class="case-layout">
+
+  <aside class="case-sidebar reveal">
+    <p class="sidebar-title">Berkas Kasus</p>
+    <span class="server-badge" id="serverStatusScan">Memeriksa server...</span>
+
+    <div class="field">
+      <label class="field-label">Jenis Konten</label>
+      <div class="mode-toggle">
+        <button type="button" data-mode="teks" class="active">Teks</button>
+        <button type="button" data-mode="link">Link Video</button>
+        <button type="button" data-mode="foto">Foto</button>
+      </div>
+    </div>
+
+    <p class="helper">Pilih jenis konten, isi bidang di sebelah kanan, lalu klik <strong>Mulai Scan</strong>. API key Gemini dikelola oleh server, tidak perlu Anda masukkan di sini.</p>
+
+    <a href="history.html" class="history-link">📜 Lihat Riwayat Pemeriksaan</a>
+  </aside>
+
+  <main class="case-main reveal">
+    <div class="report-head">
+      <h1>Scan Nalar</h1>
+      <span class="case-id">SENIOR EPISTEMIC ANALYST · GEMINI</span>
+    </div>
+    <p class="report-sub">Bedah konten untuk mendeteksi disinformasi, manipulasi AI/deepfake, dan jebakan ekonomi atensi.</p>
+
+    <div id="inputTeks" class="field">
+      <label class="field-label" for="textArea">Tempel teks berita / narasi</label>
+      <textarea id="textArea" rows="7" placeholder="Tempel teks di sini..."></textarea>
+    </div>
+
+    <div id="inputLink" class="field" style="display:none;">
+      <label class="field-label" for="linkArea">Tempel link video (YouTube/tiktok/Instagram/dll)</label>
+      <input type="text" id="linkArea" placeholder="https://...">
+    </div>
+
+    <div id="inputFoto" class="field" style="display:none;">
+      <label class="field-label">Foto atau unggah gambar untuk dianalisis</label>
+      <div class="photo-dropzone" id="photoDropzone">
+        <img id="photoPreview" class="photo-preview" alt="Pratinjau gambar" style="display:none;">
+        <div class="photo-dropzone-empty" id="photoDropzoneEmpty">
+          <span class="photo-icon"></span>
+          <p>Klik untuk memilih gambar, atau gunakan kamera</p>
+        </div>
+      </div>
+      <input type="file" id="photoFileInput" accept="image/jpeg,image/png,image/webp" style="display:none;">
+      <input type="file" id="photoCameraInput" accept="image/*" capture="environment" style="display:none;">
+      <div class="photo-actions">
+        <button type="button" class="btn btn-ghost" id="photoCameraBtn"> Ambil Foto</button>
+        <button type="button" class="btn btn-ghost" id="photoUploadBtn">⬆ Unggah Gambar</button>
+        <button type="button" class="btn btn-ghost" id="photoRemoveBtn" style="display:none;">✕ Hapus Gambar</button>
+      </div>
+      <label class="field-label" for="photoNote" style="margin-top:14px;">Catatan tambahan (opsional)</label>
+      <input type="text" id="photoNote" placeholder="Contoh: ini tangkapan layar dari grup WhatsApp keluarga">
+    </div>
+
+    <button class="scan-btn" id="scanBtn">Mulai Scan Nalar 🚀</button>
+
+    <div class="loading-line" id="loadingLine" style="display:none;">
+      <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+      Gemini sedang membedah anatomi informasi...
+    </div>
+
+    <div class="error-box" id="scanError"></div>
+
+    <div class="scan-result" id="scanResult">
+      <div class="scan-result-head">
+        <span>Laporan Analisis</span>
+        <span id="scanResultMeta"></span>
+      </div>
+      <div class="scan-result-body" id="scanResultBody"></div>
+    </div>
+  </main>
+
+<script src="script.js"></script>
+</body>
+</html>
